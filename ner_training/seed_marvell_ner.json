@@ -1,0 +1,90 @@
+[
+  {
+    "text": "Marvell Technology, based in Santa Clara, announced its new AI accelerator chip in Q1 2025.",
+    "entities": [
+      [0, 19, "ORG"],
+      [31, 43, "LOCATION"],
+      [55, 67, "PRODUCT"],
+      [71, 76, "DATE"]
+    ]
+  },
+  {
+    "text": "The new 5nm PHY chip was developed by Marvell for data center applications.",
+    "entities": [
+      [8, 11, "TECH"],
+      [12, 15, "TECH"],
+      [16, 20, "PRODUCT"],
+      [36, 44, "ORG"],
+      [49, 63, "APPLICATION"]
+    ]
+  },
+  {
+    "text": "In March 2024, Marvell launched ThunderX5 aimed at cloud computing workloads.",
+    "entities": [
+      [3, 12, "DATE"],
+      [14, 30, "ORG"],
+      [38, 47, "PRODUCT"],
+      [57, 72, "APPLICATION"]
+    ]
+  },
+  {
+    "text": "Intel and AMD partnered with Marvell to develop PCIe Gen5 solutions.",
+    "entities": [
+      [0, 5, "ORG"],
+      [10, 13, "ORG"],
+      [24, 41, "ORG"],
+      [55, 64, "TECH"]
+    ]
+  },
+  {
+    "text": "Marvell’s presence at the Taipei fab demonstrates its commitment to global manufacturing.",
+    "entities": [
+      [0, 8, "ORG"],
+      [25, 31, "LOCATION"],
+      [64, 74, "APPLICATION"]
+    ]
+  },
+  {
+    "text": "The Alaska C SoC supports 400G Ethernet and high-performance AI workloads.",
+    "entities": [
+      [4, 14, "PRODUCT"],
+      [23, 31, "TECH"],
+      [36, 54, "TECH"],
+      [59, 71, "APPLICATION"]
+    ]
+  },
+  {
+    "text": "Marvell unveiled its 3D XPoint memory technology in late 2023.",
+    "entities": [
+      [0, 7, "ORG"],
+      [18, 27, "TECH"],
+      [40, 46, "DATE"]
+    ]
+  },
+  {
+    "text": "Data centers rely on Marvell switch chipsets like Prestera/CX.",
+    "entities": [
+      [0, 12, "APPLICATION"],
+      [25, 32, "ORG"],
+      [33, 46, "PRODUCT"]
+    ]
+  },
+  {
+    "text": "Marvell’s new automotive Ethernet solution uses 7nm process nodes.",
+    "entities": [
+      [0, 7, "ORG"],
+      [12, 30, "APPLICATION"],
+      [39, 48, "PRODUCT"],
+      [55, 58, "TECH"]
+    ]
+  },
+  {
+    "text": "The company headquartered in Santa Clara targets AI inference with its Octeon family.",
+    "entities": [
+      [4, 11, "ORG"],
+      [28, 40, "LOCATION"],
+      [49, 52, "TECH"],
+      [69, 76, "PRODUCT"]
+    ]
+  }
+]
