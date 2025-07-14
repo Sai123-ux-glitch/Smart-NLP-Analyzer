@@ -11,7 +11,7 @@ A unified NLP toolkit with a Streamlit web interface that performs:
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/your-username/Smart-NLP-Analyzer.git
+git clone https://github.com/ambershukla1998/Smart-NLP-Analyzer.git
 cd Smart-NLP-Analyzer
 
 python -m venv venv
